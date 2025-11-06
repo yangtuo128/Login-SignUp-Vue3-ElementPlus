@@ -41,10 +41,41 @@
       .el-input .el-input__icon {
         font-size: 1.4em;
       }
+      
+      /* 顶部菜单样式 */
+      .top-menu {
+        background-color: #409EFF;
+        color: white;
+        padding: 10px 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      
+      .top-menu .menu-item {
+        color: white;
+        text-decoration: none;
+        margin-right: 30px;
+        font-size: 16px;
+        font-weight: 500;
+      }
+      
+      .top-menu .menu-item:hover {
+        color: #E6F2FF;
+      }
+      
+      .top-menu .menu-item.active {
+        color: #E6F2FF;
+        border-bottom: 2px solid #E6F2FF;
+        padding-bottom: 3px;
+      }
     </style>
   </head>
 
   <body>
+    <div class="top-menu">
+      <a href="index.html" class="menu-item active">登录</a>
+      <a href="register.html" class="menu-item">注册</a>
+      <a href="profile.html" class="menu-item">个人中心</a>
+    </div>
     <div class="container" id="app">
       <div class="forms-container">
         <div class="signin-signup">
